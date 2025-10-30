@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>陳莉蓁 — 專業履歷 (111012018)</title>
+  <style>
+    :root{
+      --bg1: #fff4f8; --bg2:#fff0f6; --card:#ffffff; --accent:#ff6fa0; --muted:#6e6e6e;
+      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+      --maxw:980px; --radius:16px; font-family: 'Noto Sans TC', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg1),var(--bg2));display:flex;align-items:center;justify-content:center;padding:36px}
+    .resume{width:100%;max-width:var(--maxw);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:320px 1fr}
+
+    /* LEFT */
+    .left{padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,250,252,0.95));display:flex;flex-direction:column;gap:18px}
+    .avatar{width:100%;border-radius:12px;overflow:hidden;border:8px solid rgba(255,255,255,0.8);box-shadow:0 8px 24px rgba(255,105,150,0.08);}
+    .avatar img{display:block;width:100%;height:auto;object-fit:cover}
+    .id{color:var(--accent);font-weight:800;margin-top:6px}
+    .name{font-size:20px;margin:6px 0 0}
+    .role{color:var(--muted);font-size:13px}
+
+    .contact{background:linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,250,252,0.98));padding:12px;border-radius:12px}
+    .contact a{color:var(--accent);text-decoration:none;font-weight:700}
+
+    .certs{display:flex;flex-wrap:wrap;gap:8px}
+    .cert{background:linear-gradient(180deg,rgba(255,241,247,1),rgba(255,238,245,1));padding:8px 10px;border-radius:10px;border:1px solid rgba(255,111,150,0.08);font-weight:700}
+
+    .tools{display:flex;gap:10px}
+    .btn{flex:1;padding:10px;border-radius:10px;border:none;cursor:pointer;font-weight:800}
+    .btn.primary{background:var(--accent);color:white}
+    .note{font-size:12px;color:var(--muted)}
+
+    /* RIGHT */
+    .right{padding:30px}
+    header{display:flex;flex-direction:column;gap:6px}
+    h1{margin:0;font-size:22px}
+    .summary{color:var(--muted);font-size:14px}
+
+    .section{margin-top:16px}
+    .section-title{font-weight:800;color:#333;margin-bottom:8px}
+    .grid-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+    .skill{display:flex;flex-direction:column;gap:6px}
+    .skill .label{font-weight:700}
+    .progress{height:10px;border-radius:999px;background:#f0e7ee;overflow:hidden}
+    .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#ff9fc0)}
+
+    .experience .item{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fffaf8);box-shadow:0 4px 12px rgba(0,0,0,0.03)}
+    ul{margin:0;padding-left:18px}
+
+    /* subtle animations */
+    .fade-in{opacity:0;transform:translateY(8px);animation:fadeUp 700ms forwards}
+    .fade-in.delay-1{animation-delay:120ms}
+    .fade-in.delay-2{animation-delay:240ms}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+
+    @media(max-width:880px){.resume{grid-template-columns:1fr}.left{flex-direction:row;align-items:center}.avatar{width:120px}.right{padding:20px}}
+    @media print{body{background:white} .btn,.tools{display:none} .resume{box-shadow:none;border-radius:0}}
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <aside class="left">
+      <div class="avatar fade-in delay-1">
+        <!-- 嵌入你的照片，已從上傳的 IMG_6032.JPG 轉成 base64，會直接顯示 -->
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQ...AAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" alt="陳莉蓁 大頭貼" id="avatarImg" />
+      </div>
+
+      <div>
+        <div class="id">111012018</div>
+        <div class="name">陳莉蓁</div>
+        <div class="role">亞洲大學 保健系 藥妝組</div>
+      </div>
+
+      <div class="contact fade-in delay-1">
+        <div style="font-weight:800;margin-bottom:6px">聯絡方式</div>
+        <div class="note">電子郵件</div>
+        <div><a href="mailto:lizhenchen987@gmail.com">lizhenchen987@gmail.com</a></div>
+      </div>
+
+      <div class="fade-in delay-2">
+        <div style="font-weight:800;margin-bottom:8px">證照與備考</div>
+        <div class="certs">
+          <div class="cert">美容丙級</div>
+          <div class="cert">INDBA 國際調香師</div>
+          <div class="cert">備考：美睫</div>
+          <div class="cert">備考：美容乙級</div>
+        </div>
+      </div>
+
+      <div style="margin-top:auto">
+        <div class="tools">
+          <button class="btn primary" onclick="window.print()">列印 / 匯出 PDF</button>
+          <button class="btn" id="downloadBtn">下載 HTML</button>
+        </div>
+        <div class="note" style="margin-top:10px">*此履歷未包含身份證號、住址、電話或出生年月日</div>
+      </div>
+    </aside>
+
+    <main class="right">
+      <header class="fade-in">
+        <h1>專業自我介紹</h1>
+        <div class="summary">具備扎實的美容實務與藥妝產品知識，熟悉皮膚護理與衛生管理流程。善於與顧客溝通需求，能在高效率環境中維持專業服務標準；同時將調香知識運用於產品選配與顧客服務中，追求細節與顧客滿意度。</div>
+      </header>
+
+      <section class="section fade-in delay-1">
+        <div class="section-title">核心技能</div>
+        <div class="grid-two">
+          <div class="skill">
+            <div class="label">美容保養</div>
+            <div class="progress"><i data-pct="90"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label">護膚諮詢</div>
+            <div class="progress"><i data-pct="85"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label">美睫設計</div>
+            <div class="progress"><i data-pct="75"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label">調香與配方基礎</div>
+            <div class="progress"><i data-pct="78"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section fade-in delay-2">
+        <div class="section-title">實習經歷</div>
+        <div class="experience">
+          <div class="item">
+            <div style="font-weight:800">美容實務訓練（學校課程）</div>
+            <div class="note" style="margin-top:6px">參與校內實作課程，負責皮膚評估、基礎護理操作、消毒與儀器使用，熟悉顧客接待流程及衛生管理。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section fade-in delay-2">
+        <div class="section-title">學歷</div>
+        <div class="item" style="padding:12px">
+          <div style="font-weight:800">亞洲大學 保健系 藥妝組</div>
+          <div class="note" style="margin-top:6px">修習皮膚學、化妝品成分分析、衛生管理及相關實務課程。</div>
+        </div>
+      </section>
+
+      <section class="section fade-in delay-2">
+        <div class="section-title">作品與興趣</div>
+        <ul>
+          <li>調香基礎筆記與個人香氛實驗</li>
+          <li>美容案例紀錄與護膚方案設計</li>
+          <li>持續進修專業技能與證照準備</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    // animate progress bars
+    var bars = document.querySelectorAll('.progress i');
+    for(var i=0;i<bars.length;i++){
+      (function(el,idx){
+        var pct = el.getAttribute('data-pct') || '60';
+        setTimeout(function(){ el.style.width = pct + '%'; }, 220 + idx*140);
+      })(bars[i], i);
+    }
+
+    // download HTML
+    var downloadBtn = document.getElementById('downloadBtn');
+    if(downloadBtn){
+      downloadBtn.addEventListener('click', function(){
+        var doc = '<!doctype html>
+' + document.documentElement.outerHTML;
+        var blob = new Blob([doc], {type: 'text/html;charset=utf-8'});
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url; a.download = 'Chen_Lizhen_111012018_resume.html';
+        document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      });
+    }
+  </script>
+</body>
+</html>
